@@ -1,4 +1,7 @@
+import { preCleaningTr } from './preCleaningBlog'
+
 export const blogDrafts = [
+  preCleaningTr,
   {
     "slug": "hrsg-kimyasal-temizlik-oncesi-hazirlik",
     "category": "Kimyasal Temizlik",

@@ -1,0 +1,57 @@
+const shared = {
+  slug: 'devreye-alma-oncesi-on-temizlik-flushing',
+  image: '/images/services/flushing-pipe-interior.jpg',
+  service: '/hizmetlerimiz/endustriyel-kimyasal-temizlik/on-temizlik-flushing',
+}
+
+export const preCleaningTr = {
+  ...shared,
+  category: 'Kimyasal Temizlik',
+  title: 'Devreye Alma Öncesi Ön Temizlik ve Flushing Nedir?',
+  summary: 'Boru hatlarında devreye alma öncesi ön temizlik nasıl planlanır? Su ile flushing, kimyasal temizlik, durulama ve kabul kontrollerini inceleyin.',
+  imageAlt: 'Ön temizlik ve flushing kapsamında değerlendirilen boru hattının iç yüzeyi',
+  serviceLabel: 'Flushing ve kimyasal ön temizlik hizmetimizi inceleyin',
+  sections: [
+    ['Ön temizlik nedir, neden devreye almadan önce yapılır?', 'Ön temizlik, yeni kurulan veya montaj çalışması tamamlanan endüstriyel sistemlerde işletmeye geçmeden önce imalat, depolama ve montaj kalıntılarının giderilmesidir. Boru hatlarında gevşek parçacıklar, kaynak kalıntıları, yağ ve korozyon ürünleri bulunabilir. Bu kirleticilerin hassas ekipmanlara taşınmasını sınırlamak ve devreyi proje kabul koşullarına hazırlamak için temizlik kapsamı belirlenir. Yeni bir sistemin dışarıdan temiz görünmesi, iç yüzeylerinin işletmeye hazır olduğunu tek başına göstermez.'],
+    ['Su ile flushing ve kimyasal ön temizlik arasındaki fark', 'Su ile flushing, hat içindeki gevşek parçacıkların kontrollü su akışıyla taşınarak sistemden uzaklaştırılmasına yöneliktir. Kimyasal ön temizlik ise suyla giderilemeyen yağ, pas veya oksit gibi kirlenmeler için malzemeyle uyumlu bir yöntem seçilmesini gerektirir. İki işlem aynı anlama gelmez; kirlenmeye göre ayrı uygulanabilir veya bir temizlik planının farklı aşamaları olabilir. Flushing her birikintiyi çözmez ve her yeni boru hattı için asitle temizlik gerekmez.'],
+    ['Hangi sistemlerde ön temizlik değerlendirilir?', 'Proses boru hatları, tank bağlantı devreleri, kapalı su devreleri ve enerji tesislerinin belirlenen sistemlerinde devreye alma öncesi temizlik değerlendirilebilir. Kazan ve HRSG gibi ekipmanların temizliği kendi üretici gereklilikleri ve onaylı prosedürleriyle planlanır; genel bir boru hattı flushing uygulaması bu gerekliliklerin yerine geçmez. Karbon çeliği, paslanmaz çelik, contalar ve diğer temas malzemeleri yöntem seçiminde birlikte ele alınır.'],
+    ['Uygulama öncesi devre sınırları nasıl belirlenir?', 'P&ID, hat listesi ve ekipman bilgileri üzerinden temizlenecek devre, kapsam dışı ekipmanlar ve izolasyon noktaları tanımlanır. Hassas elemanların korunması veya geçici olarak devre dışına alınması ihtiyacı üretici talimatlarıyla değerlendirilir. Besleme ve dönüş bağlantıları, drenaj, havalıklar ve numune noktaları belirlenir. Kör noktalar ve düşük akış alanları gözden geçirilerek temizlik akışının hedeflenen hatlara ulaşması sağlanır.'],
+    ['Pompa, debi ve kimyasal yöntem seçimi', 'Pompa ve geçici bağlantılar devre geometrisi, basınç kayıpları ve projede tanımlanan akış ihtiyacına göre seçilir. Bütün sistemlere uygulanabilecek tek bir debi veya temizlik süresi yoktur. Kimyasal aşama gerekiyorsa kirleticinin türü, malzeme uyumu, dolum suyu ve üretici sınırlamaları değerlendirilir. Konsantrasyon, sıcaklık ve süre sınırları onaylı prosedürde tanımlanır. Bir başka tesiste kullanılan reçete, yeni bir sisteme doğrudan aktarılmaz.'],
+    ['Durulama ve temizlik kabulü nasıl yapılır?', 'Tamamlanma kriterleri uygulamadan önce müşteri ve ilgili teknik taraflarla kararlaştırılır. Projeye göre görsel muayene, filtre veya süzgeç kontrolleri, su numuneleri ve belirlenen analizler kullanılabilir. Kimyasal uygulama sonrasında durulama, ilgili prosedürdeki sonlandırma koşullarına kadar sürdürülür. Yalnızca çıkan suyun berrak görünmesi, tüm kabul koşullarının sağlandığını kanıtlamaz. Uygulama ve ölçüm kayıtları teslim değerlendirmesinin parçasıdır.'],
+    ['Temizlikten sonra yeniden kirlenme nasıl önlenir?', 'Temizlenen sistemin açık bırakılması, uygunsuz dolum suyu veya daha sonra yapılan montaj çalışmaları yeniden kirlenmeye yol açabilir. Devreye almaya kadar geçecek süreye göre kapatma, koruma ve gerekiyorsa pasivasyon adımları belirlenir. Atık çözelti ve durulama suyu yönetimi saha koşulları ve geçerli gerekliliklere göre önceden planlanır. Ön temizlik bir hazırlık aşamasıdır; işletme dönemindeki su şartlandırma ve düzenli izleme ihtiyacını ortadan kaldırmaz.'],
+    ['Kelven Kimya ile teknik değerlendirme', 'Kelven Kimya, boru hatları ve proses sistemlerinde su ile flushing ve ihtiyaca uygun kimyasal ön temizlik hizmetleri sunar. Kendi ekipmanları ve sirkülasyon pompalarıyla uygulama kapsamı, devre bilgileri ve proje kabul kriterlerine göre planlanır. Teknik değerlendirme için P&ID, malzeme listesi, devre hacmi, bağlantı imkanları ve devreye alma takviminin paylaşılması hazırlık sürecini destekler. Aşağıdaki hizmet bağlantısından uygulama kapsamını inceleyebilir, iletişim sayfamızdan projeniz için değerlendirme talep edebilirsiniz.'],
+  ],
+  checklist: ['P&ID, hat listesi ve temizlenecek devrenin sınırları', 'Malzemeler, devre hacmi ve bilinen kirlenme bilgileri', 'Üretici şartnamesi ve temizlik kabul kriterleri', 'Su, enerji, geçici bağlantı, drenaj ve atık yönetimi imkanları', 'Devreye alma tarihi ve temizlik sonrası koruma planı'],
+  faq: [
+    ['Flushing ile kimyasal temizlik aynı işlem mi?', 'Hayır. Su ile flushing gevşek parçacıkların akışla uzaklaştırılmasına, kimyasal temizlik ise seçilen yöntemle uyumlu kirleticilerin giderilmesine yöneliktir. İhtiyaç devreye göre belirlenir.'],
+    ['Ön temizlik ne kadar sürer?', 'Süre; devrenin büyüklüğüne, bağlantı hazırlığına, kirlenmeye, seçilen aşamalara ve kabul kontrollerine bağlıdır. Teknik değerlendirme yapılmadan sabit süre verilmesi uygun değildir.'],
+    ['Yeni boru hatlarında mutlaka asit kullanılır mı?', 'Hayır. Asit kullanımı otomatik bir gereklilik değildir. Kirlenme, malzeme uyumu ve üretici şartları değerlendirilerek uygun yöntem belirlenir.'],
+    ['Ön temizlikten sonra sistem hemen işletmeye alınabilir mi?', 'Temizlik kabulünün yanında üreticinin ve tesisin diğer devreye alma kontrolleri de tamamlanmalıdır. Bekleme süresi varsa uygun koruma planı uygulanır.'],
+  ],
+}
+
+export const preCleaningEn = {
+  ...shared,
+  category: 'Chemical Cleaning',
+  title: 'Pre-commissioning Cleaning and Flushing of Pipework',
+  summary: 'How to plan pre-commissioning pipework cleaning: water flushing, chemical pre-cleaning, rinsing, acceptance checks and protection before start-up.',
+  imageAlt: 'Internal pipe surface considered during pre-cleaning and flushing assessment',
+  serviceLabel: 'Explore our flushing and chemical pre-cleaning service',
+  sections: [
+    ['What is pre-commissioning cleaning?', 'Pre-commissioning cleaning removes fabrication, storage and installation residues before an industrial system enters service. Loose particles, welding debris, oil and corrosion products may remain inside new pipework. Cleaning prepares the defined circuit for project acceptance and helps limit the transfer of contaminants to sensitive equipment. A clean external appearance alone does not establish internal cleanliness.'],
+    ['Water flushing versus chemical pre-cleaning', 'Water flushing uses controlled flow to carry loose particles out of the circuit. Chemical pre-cleaning addresses contamination such as oil, rust or oxides through a material-compatible method where required. These are different operations and may be performed separately or as stages of one cleaning plan. Flushing does not dissolve every deposit, and acid cleaning is not automatically necessary for new pipework.'],
+    ['Which systems require assessment?', 'Process piping, tank connection circuits, closed water circuits and designated power-plant systems may require pre-commissioning cleaning. Boilers and HRSGs follow their own manufacturer requirements and approved procedures. A general pipework flushing operation does not replace these requirements. Metals, seals and other wetted materials must be assessed together.'],
+    ['Define circuit boundaries before work starts', 'Review P&IDs, line lists and equipment details to define cleaning boundaries, exclusions and isolation points. Assess protection or temporary removal of sensitive components against manufacturer instructions. Identify supply and return connections, drains, vents and sampling points. Review dead legs and low-flow areas so that the planned cleaning flow reaches the intended pipework.'],
+    ['Select pumps, flow conditions and cleaning stages', 'Select pumps and temporary connections for the circuit geometry, pressure losses and project flow requirements. There is no universal flow rate or cleaning duration for every system. Where chemicals are needed, assess contamination, material compatibility, fill water and manufacturer restrictions. Concentration, temperature and duration limits belong in the approved procedure rather than a generic recipe copied from another installation.'],
+    ['Rinsing and acceptance checks', 'Agree completion criteria with the client and relevant technical parties before execution. Depending on the project, checks may include visual inspection, filter or strainer inspection, water sampling and specified analyses. After chemical treatment, rinse to the termination criteria in the procedure. Clear-looking discharge water alone does not demonstrate that all acceptance conditions have been met. Record execution and measurement results for handover.'],
+    ['Protect the cleaned system until start-up', 'Open connections, unsuitable fill water or later installation work may reintroduce contamination. Plan closure, preservation and any required passivation for the period before commissioning. Arrange waste-solution and rinse-water management for site conditions and applicable requirements. Pre-cleaning does not replace operating water treatment and routine monitoring.'],
+    ['Technical assessment with Kelven Kimya', 'Kelven Kimya provides water flushing and chemical pre-cleaning tailored to piping and process-system requirements, using its own equipment and circulation pumps. Share P&IDs, materials, circuit volumes, available connections and the commissioning schedule to support assessment. Use the service link below to review the scope or contact us to discuss your project.'],
+  ],
+  checklist: ['P&IDs, line lists and cleaning boundaries', 'Materials, circuit volumes and known contamination', 'Manufacturer requirements and acceptance criteria', 'Water, power, temporary connections, drainage and waste arrangements', 'Commissioning schedule and post-cleaning preservation plan'],
+  faq: [
+    ['Are flushing and chemical cleaning the same?', 'No. Water flushing carries loose particles out of the circuit; chemical cleaning addresses contaminants compatible with the selected method. The required stages depend on the system.'],
+    ['How long does pre-cleaning take?', 'Duration depends on circuit size, connection preparation, contamination, selected stages and acceptance checks. A fixed duration requires project assessment.'],
+    ['Does new pipework always need acid cleaning?', 'No. Select the method after assessing contamination, material compatibility and manufacturer requirements.'],
+    ['Can the system start operating immediately after cleaning?', 'Cleaning acceptance must be accompanied by the other manufacturer and site commissioning checks. Apply suitable preservation if start-up is delayed.'],
+  ],
+}

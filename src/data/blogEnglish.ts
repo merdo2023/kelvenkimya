@@ -1,4 +1,7 @@
+import { preCleaningEn } from './preCleaningBlog'
+
 export const blogEnglish = [
+  preCleaningEn,
   {
     "slug": "hrsg-kimyasal-temizlik-oncesi-hazirlik",
     "category": "Chemical Cleaning",
