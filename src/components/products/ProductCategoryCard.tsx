@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { Link } from '@/i18n/navigation'
 import { useTranslation } from '@/hooks/useTranslation'
 import { motion } from 'framer-motion'
@@ -9,6 +10,7 @@ import { routes } from '@/data/routes'
 import { highlightText } from '@/lib/highlightText'
 import { ProductItemRow } from './ProductItemRow'
 import type { ProductCategory } from '@/types/locale'
+import { getPicklingProducts, picklingCategoryId, picklingPath } from '@/data/pickling'
 
 interface ProductCategoryCardProps {
   category: ProductCategory
@@ -27,6 +29,7 @@ export function ProductCategoryCard({
   const accent = cardAccentColors[accentIndex % cardAccentColors.length]
   const number = String(accentIndex + 1).padStart(2, '0')
   const detailPaths: Record<string, string> = {
+    [picklingCategoryId]: picklingPath,
     kimyasal_temizlik_urunleri: '/hizmetlerimiz/endustriyel-kimyasal-temizlik-urunleri',
     kazan_suyu_kimyasallari: '/hizmetlerimiz/su-sartlandirma-kimyasallari/kazan-suyu-sartlandirma-kimyasallari',
     sogutma_suyu_kimyasallari: '/hizmetlerimiz/su-sartlandirma-kimyasallari/sogutma-kulesi-suyu-sartlandirma-kimyasallari',
@@ -67,7 +70,21 @@ export function ProductCategoryCard({
         </header>
 
         <ul className="grid gap-3 p-4 sm:grid-cols-2 sm:gap-3 sm:p-5 lg:grid-cols-1 xl:grid-cols-2">
-          {category.products.map((product, productIndex) => (
+          {category.id === picklingCategoryId ? getPicklingProducts(i18n.language, process.env.NODE_ENV === 'development').filter(product => category.products.some(item => item.name === product.code)).map(product => (
+            <li key={product.id} className="h-full rounded-xl border border-border/40 bg-[#fbfcfd]">
+              <div className="flex h-full gap-3.5 p-3.5 sm:gap-4 sm:p-4">
+                <Link href={picklingPath + '#' + product.id} className="relative block h-[7.25rem] w-[7.25rem] shrink-0 overflow-hidden rounded-lg border border-border/30 bg-white sm:h-[7.75rem] sm:w-[7.75rem]">
+                  <div className="relative h-full w-full p-2"><Image src={product.image} alt={i18n.language === 'tr' ? `${product.code} etiketli mavi ürün bidonu` : `Blue product container labelled ${product.code}`} fill sizes="(max-width: 640px) 116px, 124px" className="object-contain" /></div>
+                </Link>
+                <div className="flex min-w-0 flex-1 flex-col">
+                  <h3 className="break-words text-[0.9375rem] font-semibold leading-snug text-navy">{highlightText(product.code, searchQuery)}</h3>
+                  {product.draft && <p className="mt-1 text-xs font-semibold text-brand-blue">{i18n.language === 'tr' ? 'Taslak' : 'Draft'}</p>}
+                  <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-muted">{highlightText(product.title, searchQuery)}</p>
+                  <Link href={picklingPath + '#' + product.id} className="mt-3 inline-block text-xs font-semibold text-brand-blue hover:underline">{i18n.language === 'tr' ? 'Ürün detaylarını incele' : 'Explore product details'} →</Link>
+                </div>
+              </div>
+            </li>
+          )) : category.products.map((product, productIndex) => (
             <ProductItemRow
               key={product.name}
               product={product}

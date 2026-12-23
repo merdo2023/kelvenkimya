@@ -5,6 +5,7 @@ import type { ProductCategory, ServiceItem } from '@/types/locale'
 import { sortProductCategories } from './productPreview'
 import { mapProjects, type ProjectMessage } from './projeler'
 import { findProductPage } from './productPages'
+import { picklingCatalogCategory } from './pickling'
 
 type LocaleMessages = {
   products: { categories: ProductCategory[] }
@@ -23,7 +24,7 @@ async function loadLocaleMessages(locale: AppLocale): Promise<LocaleMessages> {
 
 export async function getProductCategories(locale: AppLocale): Promise<ProductCategory[]> {
   const messages = await loadLocaleMessages(locale)
-  return sortProductCategories(messages.products.categories).map(category => ({
+  return sortProductCategories([...messages.products.categories, picklingCatalogCategory(locale, process.env.NODE_ENV === 'development')]).map(category => ({
     ...category,
     products: category.products.filter(product => category.id !== 'sogutma_suyu_kimyasallari' || product.name !== 'SILIFOAM 101').sort((a, b) => {
       if (category.id !== 'sogutma_suyu_kimyasallari') return 0

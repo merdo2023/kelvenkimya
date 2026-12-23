@@ -3,12 +3,13 @@ import type { ProductCategory } from '@/types/locale'
 /** Product categories with images — priority order for catalog and home preview. */
 export const PRIORITY_PRODUCT_CATEGORY_IDS = [
   'kimyasal_temizlik_urunleri',
+  'paslanmaz_celik_pickling_kimyasallari',
   'kazan_suyu_kimyasallari',
   'sogutma_suyu_kimyasallari',
   'havuz_kimyasallari',
 ] as const
 
-export const HOME_PREVIEW_CATEGORY_IDS = PRIORITY_PRODUCT_CATEGORY_IDS
+export const HOME_PREVIEW_CATEGORY_IDS = ['kimyasal_temizlik_urunleri', 'kazan_suyu_kimyasallari', 'sogutma_suyu_kimyasallari', 'havuz_kimyasallari'] as const
 
 export const HOME_PREVIEW_CATEGORY_LIMIT = 4
 

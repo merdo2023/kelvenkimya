@@ -16,6 +16,7 @@ export function ProductsNavLinks({ mobile = false, isTransparent = false, onNavi
   const tr = i18n.language === 'tr'
   const links = [
     { href: `${routes.products}#kimyasal_temizlik_urunleri`, label: tr ? 'Endüstriyel Temizlik ve Bakım Kimyasalları' : 'Industrial Cleaning and Maintenance Chemicals' },
+    { href: '/urunlerimiz/paslanmaz-celik-pickling-kimyasallari', label: tr ? 'Paslanmaz Çelik Pickling Kimyasalları' : 'Stainless Steel Pickling Chemicals' },
     { href: `${routes.products}#kazan_suyu_kimyasallari`, label: tr ? 'Kazan Suyu Şartlandırma Kimyasalları' : 'Boiler Water Treatment Chemicals' },
     { href: `${routes.products}#sogutma_suyu_kimyasallari`, label: tr ? 'Soğutma Suyu Şartlandırma Kimyasalları' : 'Cooling Water Treatment Chemicals' },
     { href: `${routes.products}#havuz_kimyasallari`, label: tr ? 'Havuz Kimyasalları' : 'Pool Chemicals' },

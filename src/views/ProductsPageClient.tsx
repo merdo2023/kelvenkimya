@@ -16,6 +16,7 @@ import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
 import { productPages, productPagePath } from '@/data/productPages'
+import { picklingCategoryId, picklingPath } from '@/data/pickling'
 
 type ProductsPageClientProps = {
   categories: ProductCategory[]
@@ -26,7 +27,7 @@ export function ProductsPageClient({ categories }: ProductsPageClientProps) {
   const tr = i18n.language === 'tr'
   const featured = [
     { id: 'kimyasal_temizlik_urunleri', title: tr ? 'Kimyasal Temizlik Ürünleri' : 'Chemical Cleaning Products', description: tr ? 'Kelvenoks Ferlin serisi ve tamamlayıcı temizlik ürünleri.' : 'Kelvenoks Ferlin series and complementary cleaning products.', image: '/images/products/kelvenoks/ferlin-123.png', href: '/hizmetlerimiz/endustriyel-kimyasal-temizlik-urunleri' },
-    { id: 'kazan_suyu_kimyasallari', title: tr ? 'Kazan Suyu Kimyasalları' : 'Boiler Water Chemicals', description: tr ? 'Kazan, besi suyu ve kondens devreleri için şartlandırma.' : 'Water treatment for boiler, feedwater and condensate circuits.', image: '/images/products/1/3.png', href: '/hizmetlerimiz/su-sartlandirma-kimyasallari/kazan-suyu-sartlandirma-kimyasallari' },
+    { id: picklingCategoryId, title: tr ? 'Paslanmaz Çelik Pickling Kimyasalları' : 'Stainless Steel Pickling Chemicals', description: tr ? 'Paslanmaz yüzeylerde yağ alma, kaynak izi temizliği ve pasivasyon ürünleri.' : 'Degreasing, weld tint removal and passivation products for stainless steel surfaces.', image: '/images/products/pickling/kelven-k101.webp', href: picklingPath },
     { id: 'sogutma_suyu_kimyasallari', title: tr ? 'Soğutma Suyu Kimyasalları' : 'Cooling Water Chemicals', description: tr ? 'Kireç, korozyon ve biyolojik oluşumların kontrolü.' : 'Scale, corrosion and biological growth control.', image: '/images/products/4/4.png', href: '/hizmetlerimiz/su-sartlandirma-kimyasallari/sogutma-kulesi-suyu-sartlandirma-kimyasallari' },
   ]
   const productCount = categories.reduce((sum, category) => sum + category.products.length, 0)
